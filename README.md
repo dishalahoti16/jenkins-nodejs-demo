@@ -79,7 +79,7 @@ jenkins-nodejs-demo/
 
 Below is the Jenkins **Stage View** demonstrating an automated webhook-triggered build (`#2`) passing all stages cleanly:
 
-![Jenkins Stage View](./jenkins-stage-view.png)
+<img width="1910" height="840" alt="jenkins-stage-view png" src="https://github.com/user-attachments/assets/aef3baa3-f9cc-4046-a7d2-16dbdd34fabb" />
 
 ---
 
